@@ -1,3 +1,5 @@
+#prime number printing 
+
 puts "Enter a number:"
 gets stdin num
 
